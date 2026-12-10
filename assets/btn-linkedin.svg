@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="64" viewBox="0 0 260 64" role="img" aria-label="LinkedIn">
+<defs>
+  <linearGradient id="bd" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0A66C2"/><stop offset=".5" stop-color="#00D1FF"/><stop offset="1" stop-color="#00D1FF"/>
+    <animateTransform attributeName="gradientTransform" type="rotate" values="0 .5 .5;360 .5 .5" dur="4s" begin="0s" repeatCount="indefinite"/>
+  </linearGradient>
+  <linearGradient id="sh" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/>
+  </linearGradient>
+  <clipPath id="cp"><rect x="6" y="6" width="248" height="52" rx="26"/></clipPath>
+  <filter id="b" x="-20%" y="-50%" width="140%" height="200%"><feGaussianBlur stdDeviation="3.5"/></filter>
+</defs>
+<rect x="6" y="6" width="248" height="52" rx="26" fill="none" stroke="url(#bd)" stroke-width="4" filter="url(#b)">
+  <animate attributeName="opacity" values=".35;.9;.35" dur="2.4s" begin="0s" repeatCount="indefinite"/></rect>
+<rect x="6" y="6" width="248" height="52" rx="26" fill="#0d1117"/>
+<g clip-path="url(#cp)">
+  <rect x="-80" y="0" width="70" height="64" fill="url(#sh)" transform="skewX(-20)">
+    <animate attributeName="x" values="-90;-90;300" keyTimes="0;.55;1" dur="3.2s" begin="0s" repeatCount="indefinite"/></rect>
+</g>
+<rect x="6" y="6" width="248" height="52" rx="26" fill="none" stroke="url(#bd)" stroke-width="1.8"/>
+<rect x="28" y="18" width="30" height="30" rx="7" fill="#0A66C2"/><text x="43" y="40" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="18" font-weight="800" fill="#fff">in</text>
+<text x="76" y="30" font-family="'Segoe UI','Helvetica Neue',Helvetica,Arial,sans-serif" font-size="16" font-weight="700" fill="#E6EDF3">LinkedIn</text>
+<text x="76" y="47" font-family="'JetBrains Mono','Fira Code','SFMono-Regular',Menlo,Consolas,'Liberation Mono',monospace" font-size="11.5" fill="#8B949E">mauricio-ayllon-duran</text>
+<g fill="none" stroke="#00D1FF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M218,26 l6,6 l-6,6"><animateTransform attributeName="transform" type="translate" values="0 0;4 0;0 0" dur="1.2s" repeatCount="indefinite"/></path>
+</g>
+</svg>
