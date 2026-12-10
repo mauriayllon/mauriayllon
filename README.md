@@ -112,7 +112,6 @@
 </p>
 
 <!-- ═══════════════════════════ SNAKE ═══════════════════════════ -->
-<!-- SNAKE: enabled once the snake workflow runs
 <h2>🐍 Eating my contributions</h2>
 
 <p align="center">
@@ -122,7 +121,6 @@
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/mauriayllon/mauriayllon/output/snake-dark.svg" />
   </picture>
 </p>
--->
 
 <!-- ═══════════════════════════ CONNECT ═══════════════════════════ -->
 <img src="./assets/divider.svg" width="100%" alt="" />
